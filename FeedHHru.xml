@@ -228,7 +228,7 @@
 <param name="Помощь с трудоустройством">Нет</param>
 </offer>
 
-  <offer id="13" available="false">
+  <offer id="13" available="true">
 <name>Введение в Профориентацию взрослых</name>
 <description>Бесплатный курс по основам профориентации взрослых: от выгорания до смены профессии.</description>
 <param name="Уровень курса">С Нуля</param>
@@ -243,7 +243,7 @@
 <param name="Выдаётся сертификат">Да</param>
 <param name="Помощь с трудоустройством">Нет</param>
 </offer>
-<offer id="14" available="false">
+<offer id="14" available="true">
 <name>Введение в профессию Карьерный консультант</name>
 <description>Основы работы с запросами клиентов и начала пути карьерного консультанта.</description>
 <param name="Уровень курса">С Нуля</param>
@@ -258,7 +258,7 @@
 <param name="Выдаётся сертификат">Да</param>
 <param name="Помощь с трудоустройством">Нет</param>
 </offer>
-<offer id="15" available="false">
+<offer id="15" available="true">
 <name>Введение в профессию Профориентатор будущего</name>
 <description>Основы профориентации подростков и начало профессионального пути.</description>
 <param name="Уровень курса">С Нуля</param>
@@ -273,7 +273,7 @@
 <param name="Выдаётся сертификат">Да</param>
 <param name="Помощь с трудоустройством">Нет</param>
 </offer>
-<offer id="16" available="false">
+<offer id="16" available="true">
 <name>Введение в профессию Карьерный коуч</name>
 <description>Узнайте, как стать карьерным коучем и работать с запросами клиентов.</description>
 <param name="Уровень курса">С Нуля</param>
